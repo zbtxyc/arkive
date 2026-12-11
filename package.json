@@ -1,0 +1,10 @@
+{
+  "name": "noah-israel-beat-store",
+  "version": "1.0.0",
+  "description": "Beat store with a separate admin dashboard",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
