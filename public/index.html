@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beats &amp; Sound Kits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/store.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" id="logo"></a>
+    <nav>
+      <a href="#beats">Beats</a>
+      <a href="#kits">Sound kits</a>
+      <a href="#licenses">Licenses</a>
+      <a href="#contact">Contact</a>
+      <button class="cartbtn" id="openCart">Cart (<span id="count">0</span>)</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <h1 id="headline"></h1>
+    <p id="sub"></p>
+    <div class="eq" id="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </section>
+  <section class="wrap" id="beats">
+    <h2 id="beatsTitle"></h2>
+    <div class="filters" id="filters"></div>
+    <div class="list" id="list"></div>
+  </section>
+  <section class="wrap" id="kits">
+    <h2 id="kitsTitle"></h2>
+    <div class="kits" id="kitBox"></div>
+  </section>
+  <section class="wrap" id="licenses">
+    <h2 id="licTitle"></h2>
+    <div class="licenses" id="licBox"></div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    Questions or custom work? Email <a id="mail" href="#"></a>.
+    <div style="margin-top:6px">© <span id="yr"></span> <span id="footName"></span>. All rights reserved.</div>
+  </div>
+</footer>
+
+<div class="player" id="player">
+  <div class="wrap">
+    <button class="play" id="pBtn" aria-label="Play or pause"></button>
+    <div class="now"><b id="pTitle"></b><div class="bar"><div id="pBar"></div></div></div>
+    <button class="small" id="pAdd">Add to cart</button>
+  </div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Cart">
+  <div class="dh"><h3>Your cart</h3><button class="x" id="closeCart" aria-label="Close cart">&times;</button></div>
+  <div class="items" id="items"></div>
+  <div class="pay" id="pay">
+    <div class="total"><span>Total</span><span id="total">$0</span></div>
+    <label for="email">Email for your download links</label>
+    <input id="email" type="email" placeholder="you@example.com" autocomplete="email">
+    <button class="btn pp" id="ppBtn">Pay with PayPal or debit card</button>
+    <button class="btn card" id="stripeBtn">Pay by card (Stripe)</button>
+    <p class="note">PayPal also accepts debit and credit cards without a PayPal account. After you pay, include your email in the payment note so your files can be sent.</p>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="/store.js"></script>
+</body>
+</html>

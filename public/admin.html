@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Store dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+
+<section id="login" hidden>
+  <form id="loginForm" class="card">
+    <h1>Store dashboard</h1>
+    <p>Log in to edit your store.</p>
+    <label for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="current-password" required autofocus>
+    <p class="err" id="loginErr" role="alert"></p>
+    <button class="primary" type="submit">Log in</button>
+  </form>
+</section>
+
+<section id="app" hidden>
+  <header class="top">
+    <b class="brand">Dashboard</b>
+    <span class="status" id="status"></span>
+    <div class="topbtns">
+      <a class="ghost" href="/" target="_blank" rel="noopener">Open store</a>
+      <button class="primary" id="saveBtn" disabled>Save &amp; publish</button>
+      <button class="ghost" id="logoutBtn">Log out</button>
+    </div>
+  </header>
+  <div class="split">
+    <div class="editor">
+      <nav class="tabs" id="tabs">
+        <button data-view="beats">Beats</button>
+        <button data-view="kits">Sound kits</button>
+        <button data-view="page">Page text</button>
+        <button data-view="design">Design</button>
+        <button data-view="pay">Licenses &amp; payments</button>
+      </nav>
+      <div id="panel"></div>
+    </div>
+    <div class="previewcol">
+      <div class="prevbar">
+        <span>Live preview</span>
+        <span><button class="ghost sm" id="devDesk">Desktop</button> <button class="ghost sm" id="devPhone">Phone</button></span>
+      </div>
+      <div class="frame" id="frame"><iframe id="preview" src="/" title="Live preview of your store"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="/admin.js"></script>
+</body>
+</html>
